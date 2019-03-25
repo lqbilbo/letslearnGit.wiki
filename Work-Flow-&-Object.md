@@ -6,3 +6,7 @@ Let's talk about the tree object first. Git stores content in a simpler way than
 Let's talk about the commit object again, using the commit-tree command. Each commit object points to a snapshot of the tree object you created.
 
 save blob --> update index --> create tree object --> create commit object 
+
+# References
+You need a file to record the SHA-1 value with a simple name so that you can use these pointers instead of the SHA-1 value to do the search.
+In Git, this is called a "reference" or a refs. Using update-ref to update a reference is to add the SHA-1 value of the last commit in your current branch to the reference to the branch you are creating. Equivalent to the git branch to create a branch. The HEAD file is a reference identifier that points to the branch you are currently in.
